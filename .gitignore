@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# Log files
+logs/*.log
+
+# Database files
+*.db
+
+# Personal configuration
+config/settings.ini
